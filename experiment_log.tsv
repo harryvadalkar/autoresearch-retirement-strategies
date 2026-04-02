@@ -1,0 +1,98 @@
+exp	score	delta	status	description
+0	0.979855	+0.000000	baseline	Baseline: 4% rule, SS@67, 50/50, no Roth
+1	0.945135	-0.034720	REVERT	withdrawal rate 3.5%
+2	0.951385	-0.028470	REVERT	withdrawal rate 3.8%
+3	0.980973	+0.001118	KEEP	withdrawal rate 4.2%
+4	0.981814	+0.000841	KEEP	withdrawal rate 4.5%
+5	0.982827	+0.001013	KEEP	withdrawal rate 5.0%
+6	0.982399	-0.000428	REVERT	withdrawal rate 5.5%
+7	0.940132	-0.042695	REVERT	withdrawal rate 3.2%
+8	0.980552	-0.002275	REVERT	withdrawal rate 4.1%
+9	0.983649	+0.000822	KEEP	equity allocation 30%
+10	0.983139	-0.000510	REVERT	equity allocation 35%
+11	0.982355	-0.001294	REVERT	equity allocation 40%
+12	0.981271	-0.002378	REVERT	equity allocation 45%
+13	0.977667	-0.005982	REVERT	equity allocation 55%
+14	0.974835	-0.008814	REVERT	equity allocation 60%
+15	0.976995	-0.006654	REVERT	SS claiming age 62
+16	0.978461	-0.005188	REVERT	SS claiming age 64
+17	0.979538	-0.004111	REVERT	SS claiming age 66
+18	0.980144	-0.003505	REVERT	SS claiming age 68
+19	0.980313	-0.003336	REVERT	SS claiming age 70
+20	0.978680	-0.004969	REVERT	Roth conversion $10,000/yr until age 72
+21	0.953993	-0.029656	REVERT	Roth conversion $20,000/yr until age 72
+22	0.951376	-0.032273	REVERT	Roth conversion $30,000/yr until age 72
+23	0.943280	-0.040369	REVERT	Roth conversion $50,000/yr until age 72
+24	0.978865	-0.004784	REVERT	Roth conversion to fill 47150 bracket
+25	0.878869	-0.104780	REVERT	Roth conversion to fill 100525 bracket
+26	0.837454	-0.146195	REVERT	Roth convert 10% of trad balance annually
+27	0.972212	-0.011437	REVERT	Roth conversion only when market down >10%
+28	0.914225	-0.069424	REVERT	Aggressive Roth: $50K/yr until 72, $20K after
+29	0.929429	-0.054220	REVERT	Roth convert to fill 22% bracket, stop at 73
+30	0.982378	-0.001271	REVERT	Constant percentage: 5% of total balance
+31	0.980420	-0.003229	REVERT	Constant percentage: 4.5% of total balance
+32	0.976601	-0.007048	REVERT	Constant percentage: 4% of total balance
+33	0.980232	-0.003417	REVERT	Guardrails: cut@6%/1x, raise@3.0%/1.10x
+34	0.980043	-0.003606	REVERT	Guardrails: cut@7%/1x, raise@2.5%/1.08x
+35	0.980319	-0.003330	REVERT	Guardrails: cut@6%/1x, raise@3.5%/1.12x
+36	0.980274	-0.003375	REVERT	Guardrails: cut@6%/1x, raise@3.0%/1.07x
+37	0.974087	-0.009562	REVERT	Vanguard dynamic 4% cap +5%/-2.5%
+38	0.972067	-0.011582	REVERT	Vanguard dynamic 4% cap +4%/-2.0%
+39	0.974986	-0.008663	REVERT	Vanguard dynamic 4% cap +6%/-3.0%
+40	0.969564	-0.014085	REVERT	Vanguard dynamic 4% cap +3%/-1.0%
+41	0.971102	-0.012547	REVERT	Capped inflation adjustment (max 3.0%/yr)
+42	0.972283	-0.011366	REVERT	Capped inflation adjustment (max 3.5%/yr)
+43	0.973343	-0.010306	REVERT	Capped inflation adjustment (max 4.0%/yr)
+44	0.974538	-0.009111	REVERT	Capped inflation adjustment (max 4.5%/yr)
+45	0.884772	-0.098877	REVERT	Actuarial: 1/(remaining years) with 90% safety
+46	0.980410	-0.003239	REVERT	Endowment: 4.5% of 3yr trailing avg
+47	0.951385	-0.032264	REVERT	Combined: wd=3.8% SS@67 Roth=$0K/yr
+48	0.947593	-0.036056	REVERT	Combined: wd=3.8% SS@67 Roth=$20K/yr
+49	0.936120	-0.047529	REVERT	Combined: wd=3.8% SS@67 Roth=$50K/yr
+50	0.951857	-0.031792	REVERT	Combined: wd=3.8% SS@70 Roth=$0K/yr
+51	0.948973	-0.034676	REVERT	Combined: wd=3.8% SS@70 Roth=$20K/yr
+52	0.940170	-0.043479	REVERT	Combined: wd=3.8% SS@70 Roth=$50K/yr
+53	0.979855	-0.003794	REVERT	Combined: wd=4.0% SS@67 Roth=$0K/yr
+54	0.953993	-0.029656	REVERT	Combined: wd=4.0% SS@67 Roth=$20K/yr
+55	0.943280	-0.040369	REVERT	Combined: wd=4.0% SS@67 Roth=$50K/yr
+56	0.980313	-0.003336	REVERT	Combined: wd=4.0% SS@70 Roth=$0K/yr
+57	0.955160	-0.028489	REVERT	Combined: wd=4.0% SS@70 Roth=$20K/yr
+58	0.946156	-0.037493	REVERT	Combined: wd=4.0% SS@70 Roth=$50K/yr
+59	0.980973	-0.002676	REVERT	Combined: wd=4.2% SS@67 Roth=$0K/yr
+60	0.980373	-0.003276	REVERT	Combined: wd=4.2% SS@67 Roth=$20K/yr
+61	0.946357	-0.037292	REVERT	Combined: wd=4.2% SS@67 Roth=$50K/yr
+62	0.981199	-0.002450	REVERT	Combined: wd=4.2% SS@70 Roth=$0K/yr
+63	0.981160	-0.002489	REVERT	Combined: wd=4.2% SS@70 Roth=$20K/yr
+64	0.948759	-0.034890	REVERT	Combined: wd=4.2% SS@70 Roth=$50K/yr
+65	0.981814	-0.001835	REVERT	Combined: wd=4.5% SS@67 Roth=$0K/yr
+66	0.984295	+0.000646	KEEP	Combined: wd=4.5% SS@67 Roth=$20K/yr
+67	0.950456	-0.033839	REVERT	Combined: wd=4.5% SS@67 Roth=$50K/yr
+68	0.982443	-0.001852	REVERT	Combined: wd=4.5% SS@70 Roth=$0K/yr
+69	0.985599	+0.001304	KEEP	Combined: wd=4.5% SS@70 Roth=$20K/yr
+70	0.952677	-0.032922	REVERT	Combined: wd=4.5% SS@70 Roth=$50K/yr
+71	0.978382	-0.007217	REVERT	CappedInfl@3.5% + SS@70 + Roth$0K
+72	0.973012	-0.012587	REVERT	CappedInfl@3.5% + SS@70 + Roth$20K
+73	0.955845	-0.029754	REVERT	CappedInfl@3.5% + SS@70 + Roth$30K
+74	0.978883	-0.006716	REVERT	CappedInfl@4.0% + SS@70 + Roth$0K
+75	0.973988	-0.011611	REVERT	CappedInfl@4.0% + SS@70 + Roth$20K
+76	0.956402	-0.029197	REVERT	CappedInfl@4.0% + SS@70 + Roth$30K
+77	0.980071	-0.005528	REVERT	Guardrails + SS@70 + Roth$0K
+78	0.957634	-0.027965	REVERT	Guardrails + SS@70 + Roth$20K
+79	0.946436	-0.039163	REVERT	Guardrails + SS@70 + Roth$50K
+80	0.959989	-0.025610	REVERT	Funded-ratio adaptive + Roth$0K
+81	0.951515	-0.034084	REVERT	Funded-ratio adaptive + Roth$30K
+82	0.976769	-0.008830	REVERT	Rising equity 30->60% + Vanguard dynamic
+83	0.977265	-0.008334	REVERT	Rising equity 25->55% + Vanguard dynamic
+84	0.975232	-0.010367	REVERT	Rising equity 35->65% + Vanguard dynamic
+85	0.935068	-0.050531	REVERT	Bracket Roth + CappedInfl@3.5% + SS@70 + 40% eq
+86	0.935392	-0.050207	REVERT	Bracket Roth + CappedInfl@3.5% + SS@70 + 50% eq
+87	0.926351	-0.059248	REVERT	Bracket Roth + Funded-ratio + SS@70
+88	0.980313	-0.005286	REVERT	Roth-first withdrawals when income < $50K + SS@70
+89	0.983012	-0.002587	REVERT	Aggressive: 5% wd + $50K Roth + SS@70 + 55% eq
+90	0.941898	-0.043701	REVERT	Conservative: 3.2% wd + no Roth + SS@62 + 35% eq
+91	0.980237	-0.005362	REVERT	Bucket: 2yr cash reserve + dynamic equity
+92	0.932628	-0.052971	REVERT	Fine-tune: wd=4.1% + current best features
+93	0.927735	-0.057864	REVERT	Fine-tune: wd=3.9% + current best features
+94	0.935068	-0.050531	REVERT	Fine-tune: wd=4.2% + current best features
+95	0.925334	-0.060265	REVERT	Fine-tune: wd=3.8% + current best features
+96	0.937536	-0.048063	REVERT	Fine-tune: wd=4.3% + current best features

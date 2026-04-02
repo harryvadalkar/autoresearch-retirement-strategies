@@ -1,0 +1,687 @@
+{
+  "experiments": [
+    {
+      "exp": 0,
+      "desc": "Baseline: 4% rule, SS@67, 50/50, no Roth",
+      "score": 0.979855,
+      "delta": 0,
+      "status": "baseline"
+    },
+    {
+      "exp": 1,
+      "desc": "withdrawal rate 3.5%",
+      "score": 0.945135,
+      "delta": -0.03472,
+      "status": "REVERT"
+    },
+    {
+      "exp": 2,
+      "desc": "withdrawal rate 3.8%",
+      "score": 0.951385,
+      "delta": -0.02847,
+      "status": "REVERT"
+    },
+    {
+      "exp": 3,
+      "desc": "withdrawal rate 4.2%",
+      "score": 0.980973,
+      "delta": 0.001118,
+      "status": "KEEP"
+    },
+    {
+      "exp": 4,
+      "desc": "withdrawal rate 4.5%",
+      "score": 0.981814,
+      "delta": 0.000841,
+      "status": "KEEP"
+    },
+    {
+      "exp": 5,
+      "desc": "withdrawal rate 5.0%",
+      "score": 0.982827,
+      "delta": 0.001013,
+      "status": "KEEP"
+    },
+    {
+      "exp": 6,
+      "desc": "withdrawal rate 5.5%",
+      "score": 0.982399,
+      "delta": -0.000428,
+      "status": "REVERT"
+    },
+    {
+      "exp": 7,
+      "desc": "withdrawal rate 3.2%",
+      "score": 0.940132,
+      "delta": -0.042695,
+      "status": "REVERT"
+    },
+    {
+      "exp": 8,
+      "desc": "withdrawal rate 4.1%",
+      "score": 0.980552,
+      "delta": -0.002275,
+      "status": "REVERT"
+    },
+    {
+      "exp": 9,
+      "desc": "equity allocation 30%",
+      "score": 0.983649,
+      "delta": 0.000822,
+      "status": "KEEP"
+    },
+    {
+      "exp": 10,
+      "desc": "equity allocation 35%",
+      "score": 0.983139,
+      "delta": -0.00051,
+      "status": "REVERT"
+    },
+    {
+      "exp": 11,
+      "desc": "equity allocation 40%",
+      "score": 0.982355,
+      "delta": -0.001294,
+      "status": "REVERT"
+    },
+    {
+      "exp": 12,
+      "desc": "equity allocation 45%",
+      "score": 0.981271,
+      "delta": -0.002378,
+      "status": "REVERT"
+    },
+    {
+      "exp": 13,
+      "desc": "equity allocation 55%",
+      "score": 0.977667,
+      "delta": -0.005982,
+      "status": "REVERT"
+    },
+    {
+      "exp": 14,
+      "desc": "equity allocation 60%",
+      "score": 0.974835,
+      "delta": -0.008814,
+      "status": "REVERT"
+    },
+    {
+      "exp": 15,
+      "desc": "SS claiming age 62",
+      "score": 0.976995,
+      "delta": -0.006654,
+      "status": "REVERT"
+    },
+    {
+      "exp": 16,
+      "desc": "SS claiming age 64",
+      "score": 0.978461,
+      "delta": -0.005188,
+      "status": "REVERT"
+    },
+    {
+      "exp": 17,
+      "desc": "SS claiming age 66",
+      "score": 0.979538,
+      "delta": -0.004111,
+      "status": "REVERT"
+    },
+    {
+      "exp": 18,
+      "desc": "SS claiming age 68",
+      "score": 0.980144,
+      "delta": -0.003505,
+      "status": "REVERT"
+    },
+    {
+      "exp": 19,
+      "desc": "SS claiming age 70",
+      "score": 0.980313,
+      "delta": -0.003336,
+      "status": "REVERT"
+    },
+    {
+      "exp": 20,
+      "desc": "Roth conversion $10,000/yr until age 72",
+      "score": 0.97868,
+      "delta": -0.004969,
+      "status": "REVERT"
+    },
+    {
+      "exp": 21,
+      "desc": "Roth conversion $20,000/yr until age 72",
+      "score": 0.953993,
+      "delta": -0.029656,
+      "status": "REVERT"
+    },
+    {
+      "exp": 22,
+      "desc": "Roth conversion $30,000/yr until age 72",
+      "score": 0.951376,
+      "delta": -0.032273,
+      "status": "REVERT"
+    },
+    {
+      "exp": 23,
+      "desc": "Roth conversion $50,000/yr until age 72",
+      "score": 0.94328,
+      "delta": -0.040369,
+      "status": "REVERT"
+    },
+    {
+      "exp": 24,
+      "desc": "Roth conversion to fill 47150 bracket",
+      "score": 0.978865,
+      "delta": -0.004784,
+      "status": "REVERT"
+    },
+    {
+      "exp": 25,
+      "desc": "Roth conversion to fill 100525 bracket",
+      "score": 0.878869,
+      "delta": -0.10478,
+      "status": "REVERT"
+    },
+    {
+      "exp": 26,
+      "desc": "Roth convert 10% of trad balance annually",
+      "score": 0.837454,
+      "delta": -0.146195,
+      "status": "REVERT"
+    },
+    {
+      "exp": 27,
+      "desc": "Roth conversion only when market down >10%",
+      "score": 0.972212,
+      "delta": -0.011437,
+      "status": "REVERT"
+    },
+    {
+      "exp": 28,
+      "desc": "Aggressive Roth: $50K/yr until 72, $20K after",
+      "score": 0.914225,
+      "delta": -0.069424,
+      "status": "REVERT"
+    },
+    {
+      "exp": 29,
+      "desc": "Roth convert to fill 22% bracket, stop at 73",
+      "score": 0.929429,
+      "delta": -0.05422,
+      "status": "REVERT"
+    },
+    {
+      "exp": 30,
+      "desc": "Constant percentage: 5% of total balance",
+      "score": 0.982378,
+      "delta": -0.001271,
+      "status": "REVERT"
+    },
+    {
+      "exp": 31,
+      "desc": "Constant percentage: 4.5% of total balance",
+      "score": 0.98042,
+      "delta": -0.003229,
+      "status": "REVERT"
+    },
+    {
+      "exp": 32,
+      "desc": "Constant percentage: 4% of total balance",
+      "score": 0.976601,
+      "delta": -0.007048,
+      "status": "REVERT"
+    },
+    {
+      "exp": 33,
+      "desc": "Guardrails: cut@6%/1x, raise@3.0%/1.10x",
+      "score": 0.980232,
+      "delta": -0.003417,
+      "status": "REVERT"
+    },
+    {
+      "exp": 34,
+      "desc": "Guardrails: cut@7%/1x, raise@2.5%/1.08x",
+      "score": 0.980043,
+      "delta": -0.003606,
+      "status": "REVERT"
+    },
+    {
+      "exp": 35,
+      "desc": "Guardrails: cut@6%/1x, raise@3.5%/1.12x",
+      "score": 0.980319,
+      "delta": -0.00333,
+      "status": "REVERT"
+    },
+    {
+      "exp": 36,
+      "desc": "Guardrails: cut@6%/1x, raise@3.0%/1.07x",
+      "score": 0.980274,
+      "delta": -0.003375,
+      "status": "REVERT"
+    },
+    {
+      "exp": 37,
+      "desc": "Vanguard dynamic 4% cap +5%/-2.5%",
+      "score": 0.974087,
+      "delta": -0.009562,
+      "status": "REVERT"
+    },
+    {
+      "exp": 38,
+      "desc": "Vanguard dynamic 4% cap +4%/-2.0%",
+      "score": 0.972067,
+      "delta": -0.011582,
+      "status": "REVERT"
+    },
+    {
+      "exp": 39,
+      "desc": "Vanguard dynamic 4% cap +6%/-3.0%",
+      "score": 0.974986,
+      "delta": -0.008663,
+      "status": "REVERT"
+    },
+    {
+      "exp": 40,
+      "desc": "Vanguard dynamic 4% cap +3%/-1.0%",
+      "score": 0.969564,
+      "delta": -0.014085,
+      "status": "REVERT"
+    },
+    {
+      "exp": 41,
+      "desc": "Capped inflation adjustment (max 3.0%/yr)",
+      "score": 0.971102,
+      "delta": -0.012547,
+      "status": "REVERT"
+    },
+    {
+      "exp": 42,
+      "desc": "Capped inflation adjustment (max 3.5%/yr)",
+      "score": 0.972283,
+      "delta": -0.011366,
+      "status": "REVERT"
+    },
+    {
+      "exp": 43,
+      "desc": "Capped inflation adjustment (max 4.0%/yr)",
+      "score": 0.973343,
+      "delta": -0.010306,
+      "status": "REVERT"
+    },
+    {
+      "exp": 44,
+      "desc": "Capped inflation adjustment (max 4.5%/yr)",
+      "score": 0.974538,
+      "delta": -0.009111,
+      "status": "REVERT"
+    },
+    {
+      "exp": 45,
+      "desc": "Actuarial: 1/(remaining years) with 90% safety",
+      "score": 0.884772,
+      "delta": -0.098877,
+      "status": "REVERT"
+    },
+    {
+      "exp": 46,
+      "desc": "Endowment: 4.5% of 3yr trailing avg",
+      "score": 0.98041,
+      "delta": -0.003239,
+      "status": "REVERT"
+    },
+    {
+      "exp": 47,
+      "desc": "Combined: wd=3.8% SS@67 Roth=$0K/yr",
+      "score": 0.951385,
+      "delta": -0.032264,
+      "status": "REVERT"
+    },
+    {
+      "exp": 48,
+      "desc": "Combined: wd=3.8% SS@67 Roth=$20K/yr",
+      "score": 0.947593,
+      "delta": -0.036056,
+      "status": "REVERT"
+    },
+    {
+      "exp": 49,
+      "desc": "Combined: wd=3.8% SS@67 Roth=$50K/yr",
+      "score": 0.93612,
+      "delta": -0.047529,
+      "status": "REVERT"
+    },
+    {
+      "exp": 50,
+      "desc": "Combined: wd=3.8% SS@70 Roth=$0K/yr",
+      "score": 0.951857,
+      "delta": -0.031792,
+      "status": "REVERT"
+    },
+    {
+      "exp": 51,
+      "desc": "Combined: wd=3.8% SS@70 Roth=$20K/yr",
+      "score": 0.948973,
+      "delta": -0.034676,
+      "status": "REVERT"
+    },
+    {
+      "exp": 52,
+      "desc": "Combined: wd=3.8% SS@70 Roth=$50K/yr",
+      "score": 0.94017,
+      "delta": -0.043479,
+      "status": "REVERT"
+    },
+    {
+      "exp": 53,
+      "desc": "Combined: wd=4.0% SS@67 Roth=$0K/yr",
+      "score": 0.979855,
+      "delta": -0.003794,
+      "status": "REVERT"
+    },
+    {
+      "exp": 54,
+      "desc": "Combined: wd=4.0% SS@67 Roth=$20K/yr",
+      "score": 0.953993,
+      "delta": -0.029656,
+      "status": "REVERT"
+    },
+    {
+      "exp": 55,
+      "desc": "Combined: wd=4.0% SS@67 Roth=$50K/yr",
+      "score": 0.94328,
+      "delta": -0.040369,
+      "status": "REVERT"
+    },
+    {
+      "exp": 56,
+      "desc": "Combined: wd=4.0% SS@70 Roth=$0K/yr",
+      "score": 0.980313,
+      "delta": -0.003336,
+      "status": "REVERT"
+    },
+    {
+      "exp": 57,
+      "desc": "Combined: wd=4.0% SS@70 Roth=$20K/yr",
+      "score": 0.95516,
+      "delta": -0.028489,
+      "status": "REVERT"
+    },
+    {
+      "exp": 58,
+      "desc": "Combined: wd=4.0% SS@70 Roth=$50K/yr",
+      "score": 0.946156,
+      "delta": -0.037493,
+      "status": "REVERT"
+    },
+    {
+      "exp": 59,
+      "desc": "Combined: wd=4.2% SS@67 Roth=$0K/yr",
+      "score": 0.980973,
+      "delta": -0.002676,
+      "status": "REVERT"
+    },
+    {
+      "exp": 60,
+      "desc": "Combined: wd=4.2% SS@67 Roth=$20K/yr",
+      "score": 0.980373,
+      "delta": -0.003276,
+      "status": "REVERT"
+    },
+    {
+      "exp": 61,
+      "desc": "Combined: wd=4.2% SS@67 Roth=$50K/yr",
+      "score": 0.946357,
+      "delta": -0.037292,
+      "status": "REVERT"
+    },
+    {
+      "exp": 62,
+      "desc": "Combined: wd=4.2% SS@70 Roth=$0K/yr",
+      "score": 0.981199,
+      "delta": -0.00245,
+      "status": "REVERT"
+    },
+    {
+      "exp": 63,
+      "desc": "Combined: wd=4.2% SS@70 Roth=$20K/yr",
+      "score": 0.98116,
+      "delta": -0.002489,
+      "status": "REVERT"
+    },
+    {
+      "exp": 64,
+      "desc": "Combined: wd=4.2% SS@70 Roth=$50K/yr",
+      "score": 0.948759,
+      "delta": -0.03489,
+      "status": "REVERT"
+    },
+    {
+      "exp": 65,
+      "desc": "Combined: wd=4.5% SS@67 Roth=$0K/yr",
+      "score": 0.981814,
+      "delta": -0.001835,
+      "status": "REVERT"
+    },
+    {
+      "exp": 66,
+      "desc": "Combined: wd=4.5% SS@67 Roth=$20K/yr",
+      "score": 0.984295,
+      "delta": 0.000646,
+      "status": "KEEP"
+    },
+    {
+      "exp": 67,
+      "desc": "Combined: wd=4.5% SS@67 Roth=$50K/yr",
+      "score": 0.950456,
+      "delta": -0.033839,
+      "status": "REVERT"
+    },
+    {
+      "exp": 68,
+      "desc": "Combined: wd=4.5% SS@70 Roth=$0K/yr",
+      "score": 0.982443,
+      "delta": -0.001852,
+      "status": "REVERT"
+    },
+    {
+      "exp": 69,
+      "desc": "Combined: wd=4.5% SS@70 Roth=$20K/yr",
+      "score": 0.985599,
+      "delta": 0.001304,
+      "status": "KEEP"
+    },
+    {
+      "exp": 70,
+      "desc": "Combined: wd=4.5% SS@70 Roth=$50K/yr",
+      "score": 0.952677,
+      "delta": -0.032922,
+      "status": "REVERT"
+    },
+    {
+      "exp": 71,
+      "desc": "CappedInfl@3.5% + SS@70 + Roth$0K",
+      "score": 0.978382,
+      "delta": -0.007217,
+      "status": "REVERT"
+    },
+    {
+      "exp": 72,
+      "desc": "CappedInfl@3.5% + SS@70 + Roth$20K",
+      "score": 0.973012,
+      "delta": -0.012587,
+      "status": "REVERT"
+    },
+    {
+      "exp": 73,
+      "desc": "CappedInfl@3.5% + SS@70 + Roth$30K",
+      "score": 0.955845,
+      "delta": -0.029754,
+      "status": "REVERT"
+    },
+    {
+      "exp": 74,
+      "desc": "CappedInfl@4.0% + SS@70 + Roth$0K",
+      "score": 0.978883,
+      "delta": -0.006716,
+      "status": "REVERT"
+    },
+    {
+      "exp": 75,
+      "desc": "CappedInfl@4.0% + SS@70 + Roth$20K",
+      "score": 0.973988,
+      "delta": -0.011611,
+      "status": "REVERT"
+    },
+    {
+      "exp": 76,
+      "desc": "CappedInfl@4.0% + SS@70 + Roth$30K",
+      "score": 0.956402,
+      "delta": -0.029197,
+      "status": "REVERT"
+    },
+    {
+      "exp": 77,
+      "desc": "Guardrails + SS@70 + Roth$0K",
+      "score": 0.980071,
+      "delta": -0.005528,
+      "status": "REVERT"
+    },
+    {
+      "exp": 78,
+      "desc": "Guardrails + SS@70 + Roth$20K",
+      "score": 0.957634,
+      "delta": -0.027965,
+      "status": "REVERT"
+    },
+    {
+      "exp": 79,
+      "desc": "Guardrails + SS@70 + Roth$50K",
+      "score": 0.946436,
+      "delta": -0.039163,
+      "status": "REVERT"
+    },
+    {
+      "exp": 80,
+      "desc": "Funded-ratio adaptive + Roth$0K",
+      "score": 0.959989,
+      "delta": -0.02561,
+      "status": "REVERT"
+    },
+    {
+      "exp": 81,
+      "desc": "Funded-ratio adaptive + Roth$30K",
+      "score": 0.951515,
+      "delta": -0.034084,
+      "status": "REVERT"
+    },
+    {
+      "exp": 82,
+      "desc": "Rising equity 30->60% + Vanguard dynamic",
+      "score": 0.976769,
+      "delta": -0.00883,
+      "status": "REVERT"
+    },
+    {
+      "exp": 83,
+      "desc": "Rising equity 25->55% + Vanguard dynamic",
+      "score": 0.977265,
+      "delta": -0.008334,
+      "status": "REVERT"
+    },
+    {
+      "exp": 84,
+      "desc": "Rising equity 35->65% + Vanguard dynamic",
+      "score": 0.975232,
+      "delta": -0.010367,
+      "status": "REVERT"
+    },
+    {
+      "exp": 85,
+      "desc": "Bracket Roth + CappedInfl@3.5% + SS@70 + 40% eq",
+      "score": 0.935068,
+      "delta": -0.050531,
+      "status": "REVERT"
+    },
+    {
+      "exp": 86,
+      "desc": "Bracket Roth + CappedInfl@3.5% + SS@70 + 50% eq",
+      "score": 0.935392,
+      "delta": -0.050207,
+      "status": "REVERT"
+    },
+    {
+      "exp": 87,
+      "desc": "Bracket Roth + Funded-ratio + SS@70",
+      "score": 0.926351,
+      "delta": -0.059248,
+      "status": "REVERT"
+    },
+    {
+      "exp": 88,
+      "desc": "Roth-first withdrawals when income < $50K + SS@70",
+      "score": 0.980313,
+      "delta": -0.005286,
+      "status": "REVERT"
+    },
+    {
+      "exp": 89,
+      "desc": "Aggressive: 5% wd + $50K Roth + SS@70 + 55% eq",
+      "score": 0.983012,
+      "delta": -0.002587,
+      "status": "REVERT"
+    },
+    {
+      "exp": 90,
+      "desc": "Conservative: 3.2% wd + no Roth + SS@62 + 35% eq",
+      "score": 0.941898,
+      "delta": -0.043701,
+      "status": "REVERT"
+    },
+    {
+      "exp": 91,
+      "desc": "Bucket: 2yr cash reserve + dynamic equity",
+      "score": 0.980237,
+      "delta": -0.005362,
+      "status": "REVERT"
+    },
+    {
+      "exp": 92,
+      "desc": "Fine-tune: wd=4.1% + current best features",
+      "score": 0.932628,
+      "delta": -0.052971,
+      "status": "REVERT"
+    },
+    {
+      "exp": 93,
+      "desc": "Fine-tune: wd=3.9% + current best features",
+      "score": 0.927735,
+      "delta": -0.057864,
+      "status": "REVERT"
+    },
+    {
+      "exp": 94,
+      "desc": "Fine-tune: wd=4.2% + current best features",
+      "score": 0.935068,
+      "delta": -0.050531,
+      "status": "REVERT"
+    },
+    {
+      "exp": 95,
+      "desc": "Fine-tune: wd=3.8% + current best features",
+      "score": 0.925334,
+      "delta": -0.060265,
+      "status": "REVERT"
+    },
+    {
+      "exp": 96,
+      "desc": "Fine-tune: wd=4.3% + current best features",
+      "score": 0.937536,
+      "delta": -0.048063,
+      "status": "REVERT"
+    }
+  ],
+  "final_score": 0.985599,
+  "elapsed": 221.54475092887878,
+  "keeps": 6,
+  "reverts": 90
+}
